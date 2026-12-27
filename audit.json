@@ -1,0 +1,50 @@
+{
+  "before": {
+    "pages": {
+      "diagnostics.html": {
+        "Уникальный содержательный title": false,
+        "Уникальное описание": false,
+        "Один непустой H1": false,
+        "Alt у всех изображений": false,
+        "Внутренняя HTML-ссылка": false,
+        "Viewport для мобильных": false,
+        "Язык страницы": false
+      },
+      "index.html": {
+        "Уникальный содержательный title": false,
+        "Уникальное описание": false,
+        "Один непустой H1": false,
+        "Alt у всех изображений": false,
+        "Внутренняя HTML-ссылка": false,
+        "Viewport для мобильных": false,
+        "Язык страницы": false
+      }
+    },
+    "passed": 0,
+    "total": 14
+  },
+  "after": {
+    "pages": {
+      "diagnostics.html": {
+        "Уникальный содержательный title": true,
+        "Уникальное описание": true,
+        "Один непустой H1": true,
+        "Alt у всех изображений": true,
+        "Внутренняя HTML-ссылка": true,
+        "Viewport для мобильных": true,
+        "Язык страницы": true
+      },
+      "index.html": {
+        "Уникальный содержательный title": true,
+        "Уникальное описание": true,
+        "Один непустой H1": true,
+        "Alt у всех изображений": true,
+        "Внутренняя HTML-ссылка": true,
+        "Viewport для мобильных": true,
+        "Язык страницы": true
+      }
+    },
+    "passed": 14,
+    "total": 14
+  }
+}
